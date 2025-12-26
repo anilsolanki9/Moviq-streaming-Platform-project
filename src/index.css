@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(1200px circle at 80% 10%, rgba(128, 90, 255, 0.25), transparent 40%),
+    radial-gradient(900px circle at 20% 90%, rgba(64, 180, 255, 0.18), transparent 45%),
+    linear-gradient(180deg, #0b061a 0%, #120b2d 45%, #0a0718 100%);
+}
+
+.vids-container::-webkit-scrollbar {
+  display: none;
+}
